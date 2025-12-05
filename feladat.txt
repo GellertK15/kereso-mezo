@@ -1,0 +1,1 @@
+Készíts egy olyan alkalmazást, amelyben a letárolt adatokat a kereső mező tartalma alapján szűrni lehet
